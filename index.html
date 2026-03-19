@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clinic Queue</title>
+</head>
+<body>
+    <h1>Clinic Queue Manager</h1>
+
+    <a href="/add">Add Patient</a>
+    <a href="/attend">Attend Next Patient</a>
+
+    <h2>Waiting List</h2>
+    <ul>
+        {% for patient in queue %}
+            <li>{{ patient.get_details() }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Total Patients Seen Today: {{ total }}</h3>
+</body>
+</html>
